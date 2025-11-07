@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Satisfacción</title>
+    <link rel="stylesheet" href="css/estilo.css" type="text/css">
+</head>
+<body>
+    <h2>Formulario de Satisfacción del Cliente</h2>
+        <form action="php/satisfaccion.php" method="post">
+            Nombre:<input type="text" id="nombre" name="nombre" placeholder="Nombre" class="grande">
+    <br> Correo Electrónico
+        <input type="email" id="email" name="email" placeholder="Correo Electrónico" class="grande">
+    <br>
+        ¿Que servicio utilizaste?
+        <select id="servicio" name="servicio" class="grande">
+            <option value="atencion_cliente">Atención al Cliente</option>
+            <option value="soporte_tecnico">Soporte Técnico</option>
+            <option value="otro">Otro</option>
+        </select>
+    <br>
+        Nivel de Satisfacción:<br>
+                <input type="radio" id="muy_satisfecho" name="satisfaccion" value="5" checked>
+                    <label for="muy_satisfecho">Muy satisfecho</label><br>
+                <input type="radio" id="satisfecho" name="satisfaccion" value="4">
+                    <label for="satisfecho">Satisfecho</label><br>
+            <input type="radio" id="neutral" name="satisfaccion" value="3">
+                <label for="neutral">Neutral</label><br>
+            <input type="radio" id="insatisfecho" name="satisfaccion" value="2">
+                <label for="insatisfecho">Insatisfecho</label><br>
+            <input type="radio" id="muy_insatisfecho" name="satisfaccion" value="1">
+                <label for="muy_insatisfecho">Muy insatisfecho</label>
+    <br>
+        <button type="submit" name="enviar">Enviar</button>
+        </form>
+</body>
+</html>

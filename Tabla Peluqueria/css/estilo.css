@@ -1,0 +1,14 @@
+table {
+   border-collapse: collapse;
+  margin-left: auto ;
+  margin-right: auto;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  width: 700px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}

@@ -1,0 +1,18 @@
+body{
+    font-family: copperplate;
+    font-size: 50px;
+    color: #009;
+    background-color: #0f0;
+}
+ol{
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(255, 26, 117);
+    width: 400px;
+    border-radius: 90px;
+    border-style: outset;
+    border-width: 20px;
+    border-color: #2F4901;
+    padding: 50px;
+    padding-left: 120px;
+}

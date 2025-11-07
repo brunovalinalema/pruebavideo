@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 2</title>
+</head>
+<body>
+    
+    <form action="php/datos.php" method="post">
+        <!--Texto-->
+        <label for="nombre">Nombre Completo</label>
+        <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre y apellidos" maxlength="120" />
+        <br><br>
+        <!--Fecha-->
+         <label for="fecha_nac">Fecha de Nacimiento</label>
+        <input id="fecha_nac" name="fecha_nac" type="date" required />
+        <br><br>
+        <!--Número-->
+         <label for="cantidad">Cantidad</label>
+        <input id="cantidad" name="cantidad" type="number" required step="1" min="0" max="999999" placeholder="0" />
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

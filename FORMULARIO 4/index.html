@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 4</title>
+    <link rel="stylesheet" href="css/estilo.css" type="text/css">
+</head>
+<body>
+    <br>
+    <br>
+    <h1>FORMULARIO</h1>
+    <form>
+        Apellidos:<input type="text" id="apellidos" name="apellidos" placeholder="Apellidos"><br>
+        Nombre:<input type="text" id="nombre" name="nombre" placeholder="Nombre"><br>
+        Año de nacimiento:<input type="number" id="añodenacimiento" name="añodenacimiento" placeholder="Año de nacimiento"><br>
+        Fecha de alta:<input id="fecha_nac" name="fecha_nac" type="date" required /><br>
+        Aficiones:
+        <select name="op" id="op">
+            <option value="leyenda">Elija una opción</option>
+            <option value="uno">Deportes</option>
+            <option value="dos">Lectura</option>
+            <option value="tres">Pintar, dibujar o escribir</option>
+        </select><br>
+        <input type="radio" id="londres" name="lugar" value="1" checked>
+            <label for="londres">Londres</label><br>
+        <input type="radio" id="acoruña" name="lugar" value="2">
+            <label for="acoruña">A Coruña</label><br>
+        <input type="radio" id="santiago" name="lugar" value="3">
+            <label for="santiago">Santiago</label><br>
+        <input type="radio" id="hombre" name="sexo" value="1" checked>
+            <label for="hombre">Hombre</label><br>
+        <input type="radio" id="mujer" name="sexo" value="2">
+            <label for="mujer">Mujer</label><br>
+        <br>
+        <br>
+        <button type="submit" name="enviar">Enviar</button>
+        <button type="reset" name="borrar">Borrar</button>
+    </form>  
+</body>
+</html>

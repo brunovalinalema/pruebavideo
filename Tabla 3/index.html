@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Trabajadores</title>
+    <link rel="stylesheet" href="css/estilo.css" type="text/css">
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">ID</th>
+                <th rowspan="2">Nombre</th>
+                <th colspan="2">Departamento</th>
+                <th rowspan="2">Salario</th>
+            </tr>
+            <tr>
+                <th>Área</th>
+                <th>Puesto</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Ana López</td>
+                <td rowspan="2">Ventas</td>
+                <td>Ejecutiva</td>
+                <td>1,500€</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Juan Pérez</td>
+                <td>Supervisor</td>
+                <td>2,000€</td>
+            </tr>
+            <tr>
+                <td>003</td>
+                <td>María Gómez</td>
+                <td rowspan="2">TI</td>
+                <td>Desarrolladora</td>
+                <td>2,500€</td>
+            </tr>
+            <tr>
+                <td>004</td>
+                <td>Carlos Ruiz</td>
+                <td>Administrador de Sistemas</td>
+                <td>2,300€</td>
+            </tr>
+            <tr>
+                <td>005</td>
+                <td>Lucía Torres</td>
+                <td>Recursos Humanos</td>
+                <td>Analista</td>
+                <td>1,800€</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4">Total de trabajadores</td>
+                <td>5</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select</title>
+    <link rel="stylesheet" href="css/estilo.css" type="text/css">
+</head>
+<body>
+    <form action="php/datos.php" method="post">
+        <select name="op" id="op">
+            <option value="leyenda">Escoja una opción</option>
+            <option value="uno">Primera opción</option>
+            <option value="dos">Segunda opción</option>
+            <option value="tres">Tercera opción</option>
+        </select>
+        <br>
+        <select name="op2" id="op2" multiple size="4">
+            <option value="leyenda2">Escoja una opción</option>
+            <option value="uno2">Primera opción B</option>
+            <option value="dos2">Segunda opción B</option>
+            <option value="tres2">Tercera opción B</option>
+        </select>
+        
+        <button type="submit" id="enviar" name="enviar">Enviar</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+    background-color: rgb(96, 255, 96) ;
+}
+h1{
+    margin-left: auto;
+    margin-right: auto;
+    width: 600px;
+    background-color:rgb(96, 255, 96);
+    border-radius:  5px;
+    border-style: double;
+    border-color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    text-align:center;
+}
+form{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+    border: 10px solid rgb(96, 255, 96);
+    text-align: center;
+    width: 600px;
+    padding: 20px;
+    background-color: white;
+
+}
+input,select{
+    padding: 5px;
+    margin: 10px;
+}
+label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    background-color: white;
+}
+button{
+    width: 90px;
+    border-radius: 90px;
+    height: 90px;
+    font-size: 16px;
+    background-color: rgb(96, 255, 96);
+    text-align: center;
+}
+button:hover{
+    background-color: red;
+}

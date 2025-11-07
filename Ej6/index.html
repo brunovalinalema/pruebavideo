@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sexta página de Bruno</title>
+    <style>
+        p{
+            font-family: Brush Script MT;
+            font-size: 45px;
+            /* color rgb mezcla de red, green y blue */
+            color: rgb(77, 255, 166 );
+            text-align: justify;
+            margin-left: 100px;
+            width: 50%;
+        }
+        p.puntos{
+            /* comentario */
+            /* color es el color de la letra */
+            color: black;
+            /* "margin-left" es el margen izquierdo, los pixeles desde el borde izquierdo */
+            margin-left: 50px;
+            /* "font-familiy" es el tipo de letra */
+            font-family: Blackadder ITC;
+            /* "background-color" es el color de fondo de la etiqueta (en este caso p) */
+            background-color: yellow;
+            width: 60%;
+        }
+        p.noPuntos{
+            font-family: chiller;
+            font-size: 25px;
+            background-color: purple;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!--"class" es un grupo (que tiene un nombre, 
+    en este caso: puntos) sobre el que puedo realizar 
+    distintas operaciones, por ej cambiar el estilo-->
+    <p class="puntos">[... Tipo de letra Elephant]</p>
+    <p>Ni que decir tiene que la lógica, en el transcurso 
+        de su larga y sinuosa historia, ha tenido a menudo conflictos
+        fronterizos con otras disciplinas.
+    </p>
+    <p class="puntos">[...]</p>
+    <p class="noPuntos">Este párrafo no tiene el mismo estilo que los anteriores</p>
+</body>
+</html>

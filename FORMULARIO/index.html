@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <div id="contenedor">
+        <h2>Datos personales</h2>
+        <form action="php/datos.php" id="formulario" name="formulario" method="post">
+            Nombre:<br>
+            <input type="text" name="nombre" id="nombre" value="José"/></br>
+            Apellidos: <br>
+            <input type="text" name="ape" id="ape" value="García"/></br>
+            Profesión: <br>
+            <input type="text" name="profesion" id="profesion" value="carpintero" disabled/></br>
+            Edad: <br>
+            <input type="text" name="edad" id="edad" value="40"/></br>
+            <button type="submit" name="enviar" id="enviar">Enviar</button>
+            <button type="reset" name="borrar" id="borrar">Borrar</button>
+        </form>
+    </div>
+</body>
+</html>

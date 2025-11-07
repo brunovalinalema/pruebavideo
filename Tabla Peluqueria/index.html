@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla peluqueria</title>
+    <link rel="stylesheet" href="css/estilo.css" type="text/css">
+</head>
+<body>
+    <form>
+        Nombre<input type="text" id="nombre" name="nombre" placeholder="Nombre">
+        Teléfono<input type="number" id="añodenacimiento" name="añodenacimiento">
+    </form>
+    <form>
+        <select name="op" id="op">
+    <option value="leyenda">Escoja el día</option>
+    <option>Lunes</option>
+    <option>Martes</option>
+    <option>Miércoles</option>
+    <option>Jueves</option>
+    <option>Viernes</option>
+    <option>Sábado</option>
+    <option>Domingo</option>
+    </form>
+    <form>
+        <button type="submit" name="enviar">Enviar</button>
+        <button type="reset" name="borrar">Borrar</button>
+    </form>
+    <table>
+        <thead>
+            <tr>
+                <th>Servicio</th>
+                <th>Pelo corto</th>
+                <th>Media melena</th>
+                <th>Largo</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="2">Cortar y secar</td>
+                <td>12€</td>
+                <td>13€</td>
+                <td>14€</td>
+            </tr>
+            <tr>
+                <td>.</td>
+                <td>.</td>
+                <td>.</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Mechas</td>
+                <td>25€</td>
+                <td>27€</td>
+                <td>30€</td>
+            </tr>
+            <tr>
+                <td>.</td>
+                <td>.</td>
+                <td>.</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Tinte</td>
+                <td>13€</td>
+                <td>16€</td>
+                <td>19€</td>
+            </tr>
+            <tr>
+                <td>.</td>
+                <td>.</td>
+                <td>.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
